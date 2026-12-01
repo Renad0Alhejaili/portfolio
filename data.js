@@ -5,8 +5,8 @@ window.PORTFOLIO_DATA = {
       "id": "darbi",
       "order": 1,
       "category": "app",
-      "image": "assets/darbi.webp",
-      "path": "projects/darbi.html",
+      "image": "darbi.webp",
+      "path": "darbi.html",
       "title": {
         "ar": "دربي",
         "en": "Darbi"
@@ -24,8 +24,8 @@ window.PORTFOLIO_DATA = {
       "id": "amanati",
       "order": 2,
       "category": "ux",
-      "image": "assets/amanati.webp",
-      "path": "projects/amanati.html",
+      "image": "amanati.webp",
+      "path": "amanati.html",
       "title": {
         "ar": "أمانتي",
         "en": "Amanati"
@@ -43,8 +43,8 @@ window.PORTFOLIO_DATA = {
       "id": "music-genre-classification",
       "order": 3,
       "category": "ai",
-      "image": "assets/music-genre-classification.webp",
-      "path": "projects/music-genre-classification.html",
+      "image": "music-genre-classification.webp",
+      "path": "music-genre-classification.html",
       "title": {
         "ar": "تصنيف الأنواع الموسيقية باستخدام تعلم الآلة",
         "en": "Music Genre Classification Using Machine Learning"
@@ -62,8 +62,8 @@ window.PORTFOLIO_DATA = {
       "id": "parallel-computing",
       "order": 4,
       "category": "systems",
-      "image": "assets/parallel-computing.webp",
-      "path": "projects/parallel-computing.html",
+      "image": "parallel-computing.webp",
+      "path": "parallel-computing.html",
       "title": {
         "ar": "التزامن في الأنظمة متعددة الخيوط",
         "en": "Parallel Computing: Synchronization in Multi-Threaded Systems"
@@ -81,8 +81,8 @@ window.PORTFOLIO_DATA = {
       "id": "public-library",
       "order": 5,
       "category": "web",
-      "image": "assets/public-library.webp",
-      "path": "projects/public-library.html",
+      "image": "public-library.webp",
+      "path": "public-library.html",
       "title": {
         "ar": "موقع المكتبة العامة",
         "en": "Public Library Website"
@@ -100,8 +100,8 @@ window.PORTFOLIO_DATA = {
       "id": "national-id-page",
       "order": 6,
       "category": "web",
-      "image": "assets/national-id-page.webp",
-      "path": "projects/national-id-page.html",
+      "image": "national-id-page.webp",
+      "path": "national-id-page.html",
       "title": {
         "ar": "تصميم صفحة ويب للتحقق من رقم الهوية الوطنية",
         "en": "National ID Validation Web Page Design"
@@ -119,8 +119,8 @@ window.PORTFOLIO_DATA = {
       "id": "uqu-network",
       "order": 7,
       "category": "systems",
-      "image": "assets/uqu-network.webp",
-      "path": "projects/uqu-network.html",
+      "image": "uqu-network.webp",
+      "path": "uqu-network.html",
       "title": {
         "ar": "تصميم شبكة جامعة أم القرى",
         "en": "Umm Al-Qura University Network Design"
@@ -138,8 +138,8 @@ window.PORTFOLIO_DATA = {
       "id": "arduino-fire-alarm",
       "order": 8,
       "category": "systems",
-      "image": "assets/arduino-fire-alarm.webp",
-      "path": "projects/arduino-fire-alarm.html",
+      "image": "arduino-fire-alarm.webp",
+      "path": "arduino-fire-alarm.html",
       "title": {
         "ar": "نظام إنذار الحريق باستخدام Arduino",
         "en": "Fire Alarm System Using Arduino"
